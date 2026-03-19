@@ -1,0 +1,22 @@
+# Environment — contains real secrets, never commit this
+.env
+
+# SQLite database
+*.db
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments (if you ever test locally)
+venv/
+.venv/
+env/
+
+# OS junk
+.DS_Store
+Thumbs.db

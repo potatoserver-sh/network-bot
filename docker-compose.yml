@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  potato-network-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: potato-network-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/data
+    network_mode: host
+    mem_limit: 300m
